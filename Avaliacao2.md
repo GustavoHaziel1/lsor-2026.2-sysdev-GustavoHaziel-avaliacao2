@@ -281,7 +281,9 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 > **🖼️ PRINTS:** `q8_inscricao.png` (a ficha do **seu** usuário com `cat` e `pwd`) e `q8_su_x_su_hifen.png` (os dois `pwd` diferentes).
 
 *   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que os dois `pwd` deram resultados diferentes.]
+    criei e editei o arquivo inscircao.txt usando a ferramenta nano
+    ![Q8](prints/q8_pwd.png)
+    ![Q8](prints/q8_su_x_-su.png)
 
 ---
 
