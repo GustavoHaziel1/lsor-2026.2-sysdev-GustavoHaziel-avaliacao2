@@ -301,7 +301,10 @@ Usando sempre **`su -`**, execute os testes abaixo e mostre o resultado de cada 
 > **🖼️ PRINTS:** `q9_teste_a.png`, `q9_teste_b.png`, `q9_teste_c.png` e `q9_teste_d.png`. O prompt do usuário precisa aparecer em cada print.
 
 *   **Sua resposta:**
-    [Comandos, prints e, para cada teste, uma frase explicando por que o acesso foi permitido ou negado]
+    Usei o su - nos usuarios requeridos, e tive acesso negado ou diretorio inexistente em todos
+    ![Q9](prints/q9_ana_su-.png)
+    ![Q9](prints/q9_haziel_su-.png)
+    ![Q9](prints/q9_visitante_su-.png)
 
 ---
 
